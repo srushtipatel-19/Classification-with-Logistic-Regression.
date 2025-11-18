@@ -1,0 +1,35 @@
+Model Component,Value
+Dataset,Breast Cancer Wisconsin
+Training Set Size,455 (80%)
+Testing Set Size,114 (20%)
+Number of Features,30
+Class Distribution (Test),"Benign: 72, Malignant: 42"
+,
+Algorithm,Logistic Regression
+Scaler,StandardScaler
+Max Iterations,5000
+,
+Training Accuracy,0.9868
+Testing Accuracy,0.9649
+Training AUC,0.9976
+Testing AUC,0.9960
+Precision (Test),0.9750
+Recall (Test),0.9286
+F1-Score (Test),0.9512
+,
+Confusion Matrix - TN,71
+Confusion Matrix - FP,1
+Confusion Matrix - FN,3
+Confusion Matrix - TP,39
+,
+Optimal Threshold,0.25
+Optimal Accuracy,0.9825
+Optimal Precision,0.9762
+Optimal Recall,0.9762
+Optimal F1-Score,0.9762
+,
+Default Threshold,0.50
+Default Accuracy,0.9649
+Default Precision,0.9750
+Default Recall,0.9286
+Default F1-Score,0.9512
